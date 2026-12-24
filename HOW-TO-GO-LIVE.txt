@@ -1,0 +1,32 @@
+HOW TO PUT YOUR WEBSITE ON GOOGLE
+
+1. Buy the name karakoramresin.com (if you do not have it yet) and a hosting plan.
+   If you use a different name, tell Claude first. The name is written inside the pages.
+
+2. Upload everything in this folder to your hosting.
+   In cPanel: File Manager > public_html > Upload. index.html must sit directly in public_html.
+   Turn on SSL (https) in your hosting. It is usually free.
+
+3. Open https://karakoramresin.com and place one test order.
+
+4. Tell Google about the site:
+   a. Go to https://search.google.com/search-console and sign in.
+   b. Press "Add property", choose "Domain" and type karakoramresin.com.
+   c. Google gives you a TXT code. Add it in the DNS settings where you bought the name.
+   d. Open "Sitemaps", type sitemap.xml and press Submit.
+   e. Open "URL inspection", paste your home page address and press "Request indexing".
+      Do the same for shop.html and faq.html.
+
+5. Tell Bing too: https://www.bing.com/webmasters. You can import the site from Search Console.
+
+6. Add your shop to Google: https://business.google.com (Business Profile)
+   and https://merchants.google.com (Merchant Center, for product listings).
+
+Google can take from a few days to a few weeks to show a new site. Nobody can promise the first place.
+
+WHAT IS ALREADY DONE INSIDE THE PAGES
+- Search title and description for every page
+- One web address for every page, with sitemap.xml and robots.txt
+- Product, price and FAQ information in the format Google reads
+- Short, direct answers that AI tools can quote, and llms.txt
+- Picture and text that show when someone shares the link on WhatsApp or Facebook
